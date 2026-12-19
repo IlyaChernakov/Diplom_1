@@ -1,5 +1,5 @@
 # Diplom_1
-## Unit автотесты сайта [Stellar Burgers](https://stellarburgers.nomoreparties.site/) 
+## Unit автотесты сайта [Stellar Burgers](https://stellarburgers.education-services.ru/)
 
 ### Technologies:
 * java 11
